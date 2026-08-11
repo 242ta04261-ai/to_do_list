@@ -1,0 +1,6 @@
+Task count = 3
+Task at index 1 = 0002
+After deletion:
+Task count = 2
+Task 0 = 0001
+Task 1 = 0003
